@@ -35,13 +35,19 @@ class ParcelDesk:
             raise KeyError
 
     def peding_for(self, owner):
-        pass
+        ls = []
+        for i in self.desk:
+            ls.append(i[0])
+        return ls
 
     def pickup(self, id, owner):
         pass
 
     def history(self):
-        pass
+        history = []
+        for j in len(self.desk):
+            history.append(f"Receipt #{j+1}: {self.id} ({self.owner})")
+        return history
 
     def __len__(self, desk):
         return desk
